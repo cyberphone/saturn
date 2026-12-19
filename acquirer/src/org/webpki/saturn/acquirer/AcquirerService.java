@@ -130,7 +130,7 @@ public class AcquirerService extends InitPropertyReader implements ServletContex
                                                    keyStoreEnumerator.getPrivateKey(),
                                                    keyStoreEnumerator.getPublicKey() instanceof RSAKey ?
                                                             KeyEncryptionAlgorithms.RSA_OAEP_256 : 
-                                                            KeyEncryptionAlgorithms.ECDH_ES,
+                                                            KeyEncryptionAlgorithms.ECDH_ES_HKDF_256,
                                                    keyStoreEnumerator.getKeyId()));
     }
 

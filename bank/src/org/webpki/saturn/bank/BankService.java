@@ -238,7 +238,7 @@ public class BankService extends InitPropertyReader implements ServletContextLis
                             KeyEncryptionAlgorithms.RSA_OAEP_256);
         } else {
             addDecryptioKey(keyStoreEnumerator, 
-                            KeyEncryptionAlgorithms.ECDH_ES);
+                            KeyEncryptionAlgorithms.ECDH_ES_HKDF_256);
             addDecryptioKey(keyStoreEnumerator,
                             KeyEncryptionAlgorithms.ECDH_ES_A128KW);
         }
